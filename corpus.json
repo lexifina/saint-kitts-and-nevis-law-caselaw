@@ -1,0 +1,11 @@
+{
+  "path": "saint-kitts-and-nevis/national/caselaw",
+  "name": "Case law: Saint Kitts and Nevis: case law in git",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "kn/national/caselaw",
+  "coverage": "661 decisions, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
