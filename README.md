@@ -1,6 +1,6 @@
 # Saint Kitts and Nevis: case law in git
 
-Judgments of the Eastern Caribbean Supreme Court in and for the Federation of Saint Christopher and Nevis (the High Court of Justice and the Eastern Caribbean Court of Appeal), and of the Privy Council on appeal, as the Eastern Caribbean Supreme Court publishes them on [judgments.eccourts.org](https://judgments.eccourts.org/category/saint-kitts-and-nevis/): one file and one commit per decision, dated noon America/St_Kitts on the day of judgment the court records. Private.
+Judgments of the Eastern Caribbean Supreme Court in and for the Federation of Saint Christopher and Nevis (the High Court of Justice and the Eastern Caribbean Court of Appeal), and of the Privy Council on appeal, as the Eastern Caribbean Supreme Court publishes them on [judgments.eccourts.org](https://judgments.eccourts.org/category/saint-kitts-and-nevis/): one file and one commit per decision, dated noon America/St_Kitts on the day of judgment the court records.
 
 **What is in it now:** 656 decisions (496 High Court, 158 Court of Appeal, 1 Industrial Court, 1 Privy Council), 1990 to 2026, under `high-court/`, `court-of-appeal/`, `industrial-court/`, `privy-council/`, by year. The site lists 792 Saint Kitts and Nevis entries; the rest are listed below.
 
